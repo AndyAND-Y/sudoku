@@ -1,0 +1,25 @@
+# Python bytecode and cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Environments
+.venv/
+env/
+venv/
+ENV/
+
+# Data and Puzzles
+# If your .mask files are large or generated, ignore them
+puzzles/*.mask
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Build artifacts (if you use Numba or C-extensions later)
+build/
+dist/
+*.so
