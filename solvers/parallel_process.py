@@ -6,7 +6,7 @@ from utils.constants import SudokuGrid
 from utils.solver import SudokuSolver
 
 
-class MultiprocessingSudokuSolver(SudokuSolver):
+class MultiprocessingBitmaskSolver(SudokuSolver):
     @staticmethod
     def solve(puzzles: List[SudokuGrid]) -> None:
         with ProcessPoolExecutor(max_workers=os.cpu_count()) as executor:

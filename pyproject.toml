@@ -1,0 +1,22 @@
+[build-system]
+requires = ["scikit-build-core", "pybind11"]
+build-backend = "scikit_build_core.build"
+
+[project]
+name = "sudoku_solver"
+version = "0.1.0"
+dependencies = [
+    "pybind11",
+    "pandas",
+]
+requires-python = ">=3.12"
+
+[tool.scikit-build]
+cmake.version = ">=3.15"
+build-dir = "build"
+# This tells scikit-build to treat the current directory as the source for the wheel
+wheel.packages = ["solvers", "benchmark", "utils"]
+# We will set this to empty so it installs relative to the project root
+wheel.install-dir = ""
+editable.rebuild = true
+install.components = ["python_modules"]
